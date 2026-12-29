@@ -1,0 +1,10 @@
+name: ara6087
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Neighborhood Festivals & Traditions Organizer — Planner for the street June festival (festa junina) (ARA 6087, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara6087:
+    main: src/main.cr
